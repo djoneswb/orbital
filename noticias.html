@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notícias | Orbital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+        <img src="imagens/logo.png" alt="index.html">
+    
+    <span>Orbital</span>
+    </a>
+        <nav>
+            <a href="noticias.html">Notícias</a>
+            <a href="https://www.nasa.gov/">NASA</a>
+            <a href="https://www.spacex.com/">SpaceX</a>
+            <a href="https://www.rocketlabusa.com/">Rocketlab</a>
+        </nav>
+        <div class="pesquisa">
+
+    <button class="botao-buscar" onclick="mostrarBusca()" aria-label="Abrir pesquisa">
+        <img src="imagens/lupa.png" alt="Lupa">
+    </button>
+
+    <input type="text" id="campoBusca"
+           placeholder="Pesquisar notícias...">
+
+</div>
+    </header>
+    <main id="noticias">
+        <h2>NOTÍCIAS</h2>
+        <article class="noticia">
+            <img src="imagens/buraco-negro.jpg" alt="Ilustração de buraco negro">
+            <div><h3>Espaço</h3><p>Projeto busca buracos negros perdidos da Via Láctea – e quer sua ajuda para isso</p></div>
+        </article>
+        <article class="noticia">
+            <img src="imagens/lua.jpg" alt="Lua de Marte">
+            <div><h3>Espaço</h3><p>Japão lançará a primeira missão a coletar amostras de lua de Marte</p></div>
+        </article>
+        <article class="noticia">
+            <img src="imagens/foguete.jpg" alt="Lançamento de foguete">
+            <div><h3>Ciência</h3><p>NASA envia amostras de coração e cérebro para o espaço</p></div>
+        </article>
+        <article class="noticia">
+            <img src="imagens/estrela.jpg" alt="Ilustração de estrela verde">
+            <div><h3>Espaço</h3><p>Astrônomos descobrem primeira estrela verde já encontrada no espaço</p></div>
+        </article>
+        <p id="aviso" hidden>Nenhuma notícia encontrada.</p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
